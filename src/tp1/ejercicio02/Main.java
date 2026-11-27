@@ -1,30 +1,21 @@
 package tp1.ejercicio02;
 
-public class Main {
+public class Main  {  
+     
     public static void main(String[] args) {
-        Libro[] biblioteca = {
-            new Libro("Bestiario", "Julio Cortázar", 1951),
-            new Libro("La invención de Morel", "Adolfo Bioy Casares", 1940)
-        };
+       
+        Libro libro1 = new Libro("Titulo1", "Simon Castellani", 2009);
+        Libro libro2 = new Libro("Titulo2", "Persona", 2000);
 
-        for (Libro libro : biblioteca) {
-            System.out.println(libro.ficha());
-        }
-    }
+        System.out.println(libro1.titulo + " - " + libro1.autor + " (" + libro1.anio + ")"); 
+        System.out.println(libro2.titulo + libro2.autor + libro2.anio);  
+      
+    } 
+
+
+
+   
+
+
 }
-
-class Libro {
-    private String titulo;
-    private String autor;
-    private int anio;
-
-    public Libro(String titulo, String autor, int anio) {
-        this.titulo = titulo;
-        this.autor = autor;
-        this.anio = anio;
-    }
-
-    public String ficha() {
-        return String.format("%s, de %s (%d)", titulo, autor, anio);
-    }
-}
+ 

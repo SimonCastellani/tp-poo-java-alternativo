@@ -1,23 +1,22 @@
+
 package tp1.ejercicio01;
 
+
 public class Main {
-    public static void main(String[] args) {
-        Persona una = new Persona();
-        una.nombre = "Bruno";
-        una.edad = 19;
-
-        Persona otra = new Persona();
-        otra.nombre = "Camila";
-        otra.edad = 21;
-
-        Persona[] personas = {una, otra};
-        for (Persona persona : personas) {
-            System.out.printf("%s tiene %d años.%n", persona.nombre, persona.edad);
-        }
+    public static void main(String[] args) {  
+        Persona persona1 = new Persona(); 
+         
+         
+        persona1.nombre = "Simon";
+        persona1.edad = 17; 
+     
+        Persona persona2 = new Persona();
+        persona2.nombre = "Santino";
+        persona2.edad = 30;   
+        System.out.println(persona1.nombre + "tiene" + persona1.edad + "años");
+        System.out.println(persona2.nombre + "tiene" + persona2.edad + "años");     
     }
-}
 
-class Persona {
-    public String nombre;
-    public int edad;
+ 
 }
+   
